@@ -1,0 +1,9 @@
+{
+  "name": "NOVASHOP",
+  "short_name": "NOVASHOP",
+  "description": "Prototype de marketplace NOVASHOP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6d35d4"
+}

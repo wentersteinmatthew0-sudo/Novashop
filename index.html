@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d35d4">
+  <meta name="description" content="NOVASHOP — la marketplace et les boutiques indépendantes.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>NOVASHOP — La marketplace</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NOVASHOP accueil">NOVA<span>SHOP</span></a>
+    <nav><a href="#catalogue">Découvrir</a><a href="#vendre">Vendre</a><a href="#offres">Offres</a></nav>
+    <button id="cartButton" class="cart">Panier <b id="cartCount">0</b></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LA MARKETPLACE QUI RASSEMBLE</p>
+        <h1>Découvrez. Vendez.<br><span>Faites votre place.</span></h1>
+        <p>Explorez des produits et découvrez des boutiques indépendantes réunies au même endroit.</p>
+        <a class="primary" href="#catalogue">Explorer la marketplace</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orb">N</div><div class="float-card">✦ Vos idées<br><strong>prennent place</strong></div></div>
+    </section>
+    <section id="catalogue" class="section">
+      <div class="section-head"><div><p class="eyebrow">À DÉCOUVRIR</p><h2>La sélection NOVASHOP</h2></div>
+        <input id="search" type="search" placeholder="Rechercher un produit…" aria-label="Rechercher un produit">
+      </div>
+      <div class="filters">
+        <button class="filter active" data-category="Tous">Tout</button>
+        <button class="filter" data-category="Maison">Maison</button>
+        <button class="filter" data-category="Mode">Mode</button>
+        <button class="filter" data-category="Tech">Tech</button>
+        <button class="filter" data-category="Loisirs">Loisirs</button>
+      </div>
+      <div id="products" class="products"></div>
+      <p class="demo-note">Catalogue de démonstration : les produits et les prix sont fictifs.</p>
+    </section>
+    <section id="vendre" class="seller">
+      <div><p class="eyebrow">VOTRE BOUTIQUE, VOTRE UNIVERS</p><h2>Vous avez quelque chose à vendre ?</h2>
+      <p>Présentez votre projet et préparez votre future boutique sur NOVASHOP.</p></div>
+      <form id="sellerForm"><label for="sellerEmail">Votre adresse e-mail</label><input id="sellerEmail" type="email" placeholder="vous@exemple.fr" required><button class="primary" type="submit">Manifester mon intérêt</button><small>Formulaire de démonstration : aucun message n'est envoyé.</small></form>
+    </section>
+    <section class="assistant">
+      <div class="assistant-icon">✦</div><div><p class="eyebrow">L'ASSISTANT NOVASHOP</p><h2>Un coup de main pour votre boutique</h2><p>Un espace prévu pour accueillir des outils d'aide à la rédaction, à l'organisation et à la présentation de vos produits.</p></div>
+      <span class="soon">BIENTÔT</span>
+    </section>
+    <section id="offres" class="section pricing">
+      <p class="eyebrow">DES OFFRES POUR VOS PROJETS</p><h2>Commencez gratuitement</h2>
+      <div class="plans">
+        <article><h3>Gratuit</h3><p class="price">0 €<small>/mois</small></p><p>Pour découvrir NOVASHOP et préparer sa boutique.</p></article>
+        <article class="featured"><span class="tag">PLUS DE POSSIBILITÉS</span><h3>Premium</h3><p class="price">9,99 €<small>/mois</small></p><p>Concept d'offre avec des outils d'assistance avancés.</p></article>
+        <article><h3>Pro</h3><p class="price">19,99 €<small>/mois</small></p><p>Concept d'offre pour les vendeurs qui développent leur activité.</p></article>
+      </div>
+      <p class="demo-note">Tarifs indicatifs de maquette, non commercialisés. Aucun abonnement n'est activé.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#">NOVA<span>SHOP</span></a><p>Une nouvelle place pour vos découvertes.</p><small>Prototype de démonstration — © NOVASHOP</small></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
